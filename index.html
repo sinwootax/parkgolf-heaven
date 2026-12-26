@@ -9,6 +9,7 @@
 <meta name="theme-color" content="#0f3d2a">
 <link rel="canonical" href="https://sinwootax.github.io/parkgolf-heaven/">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://sinwootax.github.io/parkgolf-heaven/images/store-1.jpg">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:site_name" content="GTR 상상 스크린파크골프">
 <meta property="og:title" content="GTR 상상 스크린파크골프 | 고양시 덕양구 성사동">
@@ -32,6 +33,7 @@
       "description": "경기도 고양시 덕양구 성사동 상상빌딩 301호에 있는 스크린파크골프장. 지하철 3호선 원당역 5번 출구 인근.",
       "url": "https://sinwootax.github.io/parkgolf-heaven/",
       "telephone": "+82-31-966-0754",
+      "image": ["https://sinwootax.github.io/parkgolf-heaven/images/store-1.jpg", "https://sinwootax.github.io/parkgolf-heaven/images/store-2.jpg"],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -219,6 +221,11 @@
   .band .sec-head p{color:#cfdcd2}
   .guide{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
   .guide.gtr{grid-template-columns:repeat(3,1fr)}
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .photos figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .photos img{display:block;width:100%;height:auto}
+  .photos figcaption{padding:12px 18px;text-align:center;font-family:var(--serif);font-weight:700;color:var(--forest)}
+  @media(max-width:860px){.photos{grid-template-columns:1fr}}
   .g-item{border:1px solid rgba(217,192,139,.35);border-radius:16px;padding:24px 20px;background:rgba(255,255,255,.04)}
   .g-item b{display:block;font-family:var(--serif);color:var(--gold-l);font-size:15px;margin-bottom:6px}
   .g-item h3{margin:0 0 8px;font-size:18px;font-family:var(--serif)}
@@ -280,6 +287,7 @@
       GTR 상상 스크린파크골프
     </a>
     <nav aria-label="주요 메뉴">
+      <a href="#photos">매장</a>
       <a href="#about">소개</a>
       <a href="#gtr">GTR 시스템</a>
       <a href="#service">레슨·용품</a>
@@ -319,6 +327,20 @@
       <circle cx="930" cy="176" r="7" fill="#f8f4ea"/>
     </svg>
   </div>
+
+  <section id="photos" aria-labelledby="h-photos">
+    <div class="wrap">
+      <div class="sec-head">
+        <small>OUR PLACE</small>
+        <h2 id="h-photos">매장 둘러보기</h2>
+        <p>넓은 타석과 대기석에서 함께 즐기는 실내 파크골프</p>
+      </div>
+      <div class="photos">
+        <figure><img src="images/store-1.jpg" width="1600" height="1200" loading="lazy" alt="GTR 상상 스크린파크골프 매장의 스크린 타석과 GTR 키오스크"><figcaption>GTR 스크린 타석</figcaption></figure>
+        <figure><img src="images/store-2.jpg" width="1600" height="1200" loading="lazy" alt="GTR 상상 스크린파크골프 매장의 대기석과 타석"><figcaption>편안한 대기 공간</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
   <section id="about" aria-labelledby="h-about">
     <div class="wrap">
