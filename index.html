@@ -33,7 +33,7 @@
       "description": "경기도 고양시 덕양구 성사동 상상빌딩 301호에 있는 스크린파크골프장. 지하철 3호선 원당역 5번 출구 인근.",
       "url": "https://sinwootax.github.io/parkgolf-heaven/",
       "telephone": "+82-31-966-0754",
-      "image": ["https://sinwootax.github.io/parkgolf-heaven/images/store-1.jpg", "https://sinwootax.github.io/parkgolf-heaven/images/store-2.jpg"],
+      "image": ["https://sinwootax.github.io/parkgolf-heaven/images/store-1.jpg", "https://sinwootax.github.io/parkgolf-heaven/images/store-2.jpg", "https://sinwootax.github.io/parkgolf-heaven/images/building.jpg"],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -226,6 +226,9 @@
   .photos img{display:block;width:100%;height:auto}
   .photos figcaption{padding:12px 18px;text-align:center;font-family:var(--serif);font-weight:700;color:var(--forest)}
   @media(max-width:860px){.photos{grid-template-columns:1fr}}
+  .bldg{margin:0 auto;max-width:860px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .bldg img{display:block;width:100%;height:auto}
+  .bldg figcaption{padding:12px 18px;text-align:center;color:var(--forest)}
   .g-item{border:1px solid rgba(217,192,139,.35);border-radius:16px;padding:24px 20px;background:rgba(255,255,255,.04)}
   .g-item b{display:block;font-family:var(--serif);color:var(--gold-l);font-size:15px;margin-bottom:6px}
   .g-item h3{margin:0 0 8px;font-size:18px;font-family:var(--serif)}
@@ -455,6 +458,7 @@
         <h2 id="h-loc">오시는 길</h2>
         <p>지하철 3호선 원당역 5번 출구 인근<br>경기도 고양시 덕양구 고양대로 1393, 상상빌딩 301호</p>
       </div>
+      <figure class="bldg"><img src="images/building.jpg" width="1600" height="1027" loading="lazy" alt="고양대로 1393 상상빌딩 외관. 3층에 GTR 파크골프스크린 간판"><figcaption>상상빌딩 <strong>3층 301호</strong> · 초록색 GTR 파크골프 간판을 찾아주세요</figcaption></figure>
       <div class="map">
         <iframe title="GTR 상상 스크린파크골프 위치 지도 (경기도 고양시 덕양구 고양대로 1393)"
           src="https://maps.google.com/maps?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EA%B3%A0%EC%96%91%EC%8B%9C%20%EB%8D%95%EC%96%91%EA%B5%AC%20%EA%B3%A0%EC%96%91%EB%8C%80%EB%A1%9C%201393&hl=ko&z=17&output=embed"
