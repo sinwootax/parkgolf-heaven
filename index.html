@@ -279,6 +279,24 @@
     .rise.d2{animation-delay:.15s}.rise.d3{animation-delay:.3s}.rise.d4{animation-delay:.45s}
     @keyframes rise{to{opacity:1;transform:none}}
   }
+  /* 휴대폰 줄바꿈 정리 */
+  body{word-break:keep-all;overflow-wrap:break-word}
+  h1,h2,h3,summary,figcaption,.slogan,.sec-head p,.where,.callbox p{text-wrap:balance}
+  .card p,.g-item p,details p,dd{text-wrap:pretty}
+  .nb{display:inline-block;white-space:nowrap}
+  .brand,.tel,.num,.btn,.fab{white-space:nowrap}
+  @media(max-width:560px){
+    .panel dl{display:block}
+    .panel dd{margin:0 0 14px}
+    .wrap{padding:0 18px}
+    .hero .wrap{padding-left:18px;padding-right:18px}
+    .brand{font-size:15.5px;gap:8px}
+    .top .tel{display:none}
+    .sec-head h2{font-size:23px}
+    footer .biz .sep{display:none}
+    footer .biz .nb{display:block}
+    footer .addr .sep{display:block;height:0;overflow:hidden}
+  }
 </style>
 </head>
 <body>
@@ -311,7 +329,7 @@
       <span class="eyebrow rise">SCREEN PARK GOLF · GOYANG</span>
       <h1 class="rise d2">GTR 상상<br><span>스크린파크골프</span></h1>
       <p class="slogan rise d3">날씨 걱정 없이, 치고 웃는 하루.<br>건강한 즐거움이 시작되는 곳</p>
-      <p class="where rise d3">경기 고양시 덕양구 성사동 · 지하철 3호선 원당역 5번 출구 인근<br>연중무휴 오전 9시 ~ 오후 10시</p>
+      <p class="where rise d3"><span class="nb">경기 고양시 덕양구 성사동</span><br><span class="nb">지하철 3호선 원당역 5번 출구 인근</span><br><span class="nb">연중무휴 오전 9시 ~ 오후 10시</span></p>
       <div class="rise d4">
         <a class="btn g" href="tel:+82319660754">전화 문의 031-966-0754</a>
         <a class="btn o" href="#gtr">GTR 시스템 장점</a>
@@ -435,11 +453,11 @@
         <div class="panel">
           <dl>
             <dt>상호</dt><dd>GTR 상상 스크린파크골프</dd>
-            <dt>주소</dt><dd><address>경기도 고양시 덕양구 고양대로 1393,<br>상상빌딩 301호 (성사동 704-10)</address></dd>
+            <dt>주소</dt><dd><address><span class="nb">경기도 고양시 덕양구</span> <span class="nb">고양대로 1393,</span> <span class="nb">상상빌딩 301호</span> <span class="nb">(성사동 704-10)</span></address></dd>
             <dt>전화</dt><dd><a href="tel:+82319660754">031-966-0754</a></dd>
             <dt>교통</dt><dd>지하철 3호선 원당역 5번 출구 인근</dd>
-            <dt>영업시간</dt><dd><strong>오전 9시 ~ 오후 10시</strong> (연중무휴)</dd>
-            <dt>서비스</dt><dd>스크린파크골프 · 개인레슨 · 파크골프용품 판매</dd>
+            <dt>영업시간</dt><dd><strong class="nb">오전 9시 ~ 오후 10시</strong> <span class="nb">(연중무휴)</span></dd>
+            <dt>서비스</dt><dd><span class="nb">스크린파크골프 ·</span> <span class="nb">개인레슨 ·</span> <span class="nb">파크골프용품 판매</span></dd>
           </dl>
         </div>
         <div class="callbox">
@@ -456,7 +474,7 @@
       <div class="sec-head">
         <small>LOCATION</small>
         <h2 id="h-loc">오시는 길</h2>
-        <p>지하철 3호선 원당역 5번 출구 인근<br>경기도 고양시 덕양구 고양대로 1393, 상상빌딩 301호</p>
+        <p><span class="nb">지하철 3호선 원당역 5번 출구 인근</span><br><span class="nb">경기도 고양시 덕양구</span> <span class="nb">고양대로 1393,</span> <span class="nb">상상빌딩 301호</span></p>
       </div>
       <figure class="bldg"><img src="images/building.jpg" width="1600" height="1027" loading="lazy" alt="고양대로 1393 상상빌딩 외관. 3층에 GTR 파크골프스크린 간판"><figcaption>상상빌딩 <strong>3층 301호</strong> · 초록색 GTR 파크골프 간판을 찾아주세요</figcaption></figure>
       <div class="map">
@@ -481,7 +499,7 @@
         <details open><summary>GTR 스크린파크골프 시스템의 장점은 무엇인가요?</summary>
           <p>듀얼 카메라 센서로 구질과 방향을 읽고, 언리얼4 엔진 그래픽과 자연스러운 물리 효과를 제공하며, GTR Swing 앱으로 스윙 기록을 확인할 수 있습니다.</p></details>
         <details open><summary>GTR 상상 스크린파크골프는 어디에 있나요?</summary>
-          <p>경기도 고양시 덕양구 고양대로 1393, 상상빌딩 301호(성사동 704-10)에 있습니다.</p></details>
+          <p>경기도 고양시 덕양구 고양대로 1393, 상상빌딩 301호 <span class="nb">(성사동 704-10)에</span> 있습니다.</p></details>
         <details open><summary>GTR 상상 스크린파크골프 전화번호는 무엇인가요?</summary>
           <p>031-966-0754 입니다.</p></details>
         <details open><summary>지하철로 어떻게 가나요?</summary>
@@ -489,7 +507,7 @@
         <details open><summary>영업시간은 어떻게 되나요?</summary>
           <p>연중무휴로 오전 9시부터 오후 10시까지 영업합니다.</p></details>
         <details open><summary>개인레슨을 받거나 용품을 살 수 있나요?</summary>
-          <p>네, 파크골프 개인레슨을 진행하고 파크골프용품을 판매합니다. 자세한 내용은 031-966-0754로 문의해 주세요.</p></details>
+          <p>네, 파크골프 개인레슨을 진행하고 파크골프용품을 판매합니다. 자세한 내용은 <span class="nb">031-966-0754로</span> 문의해 주세요.</p></details>
         <details open><summary>파크골프는 어떤 운동인가요?</summary>
           <p>공원(Park)과 골프(Golf)를 합친 생활체육입니다. 클럽 하나로 공을 쳐서 홀에 넣으며, 특별한 복장 없이 스윙하기 편한 옷차림이면 충분합니다.</p></details>
       </div>
@@ -501,8 +519,8 @@
 <footer>
   <div class="wrap">
     <p class="name">GTR 상상 스크린파크골프</p>
-    <p>대표자 임철호 | 사업자등록번호 371-17-02489 | 통신판매업 신고번호 2025-고양일산서-1337</p>
-    <p>경기도 고양시 덕양구 고양대로 1393, 상상빌딩 301호 | 전화 031-966-0754</p>
+    <p class="biz"><span class="nb">대표자 임철호</span><span class="sep"> | </span><span class="nb">사업자등록번호 371-17-02489</span><span class="sep"> | </span><span class="nb">통신판매업 신고번호 2025-고양일산서-1337</span></p>
+    <p class="addr"><span class="nb">경기도 고양시 덕양구</span> <span class="nb">고양대로 1393,</span> <span class="nb">상상빌딩 301호</span><span class="sep"> | </span><span class="nb">전화 031-966-0754</span></p>
     <p>© GTR 상상 스크린파크골프</p>
   </div>
 </footer>
